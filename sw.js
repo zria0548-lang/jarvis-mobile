@@ -1,5 +1,5 @@
-// JARVIS Mobile PWA — cache refresh for Classic Voice Engine
-const CACHE = "jarvis-mobile-v2-classic-voice";
+// JARVIS Mobile PWA — cache refresh for manual male voice selection
+const CACHE = "jarvis-mobile-v3-male-voice-picker";
 const ASSETS = ["./", "./index.html", "./styles.css", "./app.js", "./manifest.webmanifest", "./icon.svg"];
 
 self.addEventListener("install", (event) => {
