@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#030b13">
+  <meta name="description" content="JARVIS Mobile - personal voice assistant">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>JARVIS Mobile</title>
+</head>
+<body>
+  <div class="scanlines"></div>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-mark">J<span>.</span></div>
+      <div class="brand">
+        <div class="brand-name">J.A.R.V.I.S</div>
+        <div class="brand-sub">PERSONAL INTELLIGENCE SYSTEM</div>
+      </div>
+      <div class="online"><i></i><span id="systemState">STANDBY</span></div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">NEURAL INTERFACE <span>///</span> MOBILE 01</div>
+      <div class="reactor-wrap" id="reactor">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="orbit orbit-c"></div>
+        <div class="reactor-core"><div class="core-diamond"></div></div>
+        <div class="wave-bars" aria-hidden="true">
+          <b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b>
+        </div>
+      </div>
+      <div class="listen-label" id="listenLabel">SYSTEM READY</div>
+      <div class="hint" id="hint">Tekan tombol mikrofon untuk mulai berbicara</div>
+    </section>
+
+    <section class="command-card">
+      <div class="section-title"><span></span> VOICE INTERFACE <small>01 / INPUT</small></div>
+      <div class="heard" id="heard">Belum ada perintah suara.</div>
+      <div class="response-label">JARVIS RESPONSE</div>
+      <div class="response" id="response">Selamat datang. Sistem siap menerima instruksi.</div>
+      <div class="controls">
+        <button id="voiceBtn" class="voice-btn" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0M12 16v4m-4 0h8"/></svg>
+          <span id="voiceBtnText">AKTIFKAN MIKROFON</span>
+        </button>
+        <button id="speakBtn" class="icon-btn" type="button" aria-label="Ucapkan ulang jawaban">↗</button>
+      </div>
+      <div class="small-note" id="micNote">Mode suara aktif hanya saat halaman terbuka. Izinkan akses mikrofon ketika diminta.</div>
+    </section>
+
+    <section class="grid">
+      <article class="metric">
+        <div class="metric-head">DEVICE LINK <span>●</span></div>
+        <div class="metric-value" id="deviceStatus">BROWSER</div>
+        <div class="metric-foot">ANDROID WEB INTERFACE</div>
+      </article>
+      <article class="metric">
+        <div class="metric-head">LOCAL TIME <span>◷</span></div>
+        <div class="metric-value" id="clock">--:--</div>
+        <div class="metric-foot" id="dateLine">LOCAL DEVICE TIME</div>
+      </article>
+    </section>
+
+    <section class="quick">
+      <div class="section-title"><span></span> QUICK COMMANDS <small>02 / ACTIONS</small></div>
+      <div class="quick-grid">
+        <button data-command="jam berapa" type="button">◷<small>WAKTU</small></button>
+        <button data-command="buka youtube" type="button">▷<small>YOUTUBE</small></button>
+        <button data-command="buka google" type="button">⌕<small>SEARCH</small></button>
+        <button data-command="status sistem" type="button">⌁<small>STATUS</small></button>
+      </div>
+    </section>
+
+    <footer>
+      <span>JARVIS MOBILE <b>•</b> PWA PROTOTYPE 1.0</span>
+      <span>SECURE LOCAL UI</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
